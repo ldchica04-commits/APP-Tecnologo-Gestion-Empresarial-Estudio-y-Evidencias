@@ -1,0 +1,8 @@
+{
+  "name": "Tecnólogo En Gestión Empresarial: Competencias y Evidencias de Conocimiento",
+  "description": "Plataforma interactiva de aprendizaje, evaluación de competencias y generación de evidencias de conocimiento para el programa Tecnólogo en Gestión Empresarial del SENA, con estudio de RAPs, simuladores y constancias oficiales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
